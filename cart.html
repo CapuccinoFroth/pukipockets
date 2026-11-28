@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cart — PukiPockets</title>
+  <meta name="description" content="Suits chosen from the PukiPockets collection.">
+  <meta name="theme-color" content="#f4f0e8">
+  <link rel="icon" href="images/PukiPockets-squateSpace/puki_face_square_logo.webp" type="image/webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Outfit:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css?v=5">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to Content</a>
+  <header class="site-header">
+    <a class="logo" href="index.html" aria-label="PukiPockets home">
+      <img src="images/PukiPockets-squateSpace/puki_face_transparent_Black.webp" alt="" width="376" height="242">
+    </a>
+    <button class="nav-toggle" type="button" aria-label="Open Menu" aria-expanded="false" aria-controls="site-nav">
+      <span></span>
+    </button>
+    <nav class="site-nav" id="site-nav" aria-label="Primary">
+      <a href="index.html">Home</a>
+      <a class="nav-shop" href="shop.html">Shop</a>
+      <a href="sustainability.html">Sustainability</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="cart.html" aria-current="page">Cart<span class="cart-count" data-cart-count></span></a>
+    </nav>
+  </header>
+
+  <main id="main" class="cart-page">
+    <h1>Cart</h1>
+    <div data-cart-root>
+      <div class="cart-empty">
+        <p>Your cart is empty.</p>
+        <a class="btn" href="shop.html">Continue shopping</a>
+      </div>
+    </div>
+    <div class="cart-actions" data-cart-actions hidden>
+      <a class="btn" href="shop.html">Continue shopping</a>
+      <div class="choice">
+        <p class="choice-label">Pay with</p>
+        <div class="size-pick" role="group" aria-label="Pay with">
+          <a data-pay="paypal" href="https://www.paypal.com/paypalme/lorebacu" target="_blank" rel="noopener">PayPal</a>
+          <button type="button" data-pay="crypto">Crypto</button>
+        </div>
+      </div>
+      <p class="pay-note">Crypto pays the total in USDC on Base, Arbitrum, or Ethereum, or in SOL on Solana.</p>
+      <p class="pay-note" data-pay-note hidden></p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-brand">
+      <p class="footer-name">PukiPockets</p>
+      <p>Hand-made in Ecuador.</p>
+      <p><a href="mailto:pukipockets@gmail.com">pukipockets@gmail.com</a></p>
+    </div>
+    <div>
+      <p class="footer-label">Stockists</p>
+      <ul>
+        <li><a href="https://www.instagram.com/challwa.house/" target="_blank" rel="noopener">Challwa.House</a><span>Ayampe, Ecuador</span></li>
+        <li><a href="https://www.instagram.com/balsasurfcamp/" target="_blank" rel="noopener">Balsa Surf Camp</a><span>La Punta, Montañita, Ecuador</span></li>
+      </ul>
+    </div>
+    <div>
+      <p class="footer-label">Visit</p>
+      <ul>
+        <li><a href="https://www.instagram.com/pukipockets/" target="_blank" rel="noopener">Instagram</a></li>
+        <li><a href="https://www.facebook.com/pukipockets/" target="_blank" rel="noopener">Facebook</a></li>
+      </ul>
+    </div>
+  </footer>
+  <script src="js/main.js?v=7"></script>
+  <script type="module" src="js/pay.js?v=5"></script>
+</body>
+</html>

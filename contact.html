@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact — PukiPockets</title>
+  <meta name="description" content="Find PukiPockets at surf shops in Ecuador, or write to pukipockets@gmail.com.">
+  <meta name="theme-color" content="#f4f0e8">
+  <link rel="icon" href="images/PukiPockets-squateSpace/puki_face_square_logo.webp" type="image/webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Outfit:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css?v=5">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to Content</a>
+  <header class="site-header">
+    <a class="logo" href="index.html" aria-label="PukiPockets home">
+      <img src="images/PukiPockets-squateSpace/puki_face_transparent_Black.webp" alt="" width="376" height="242">
+    </a>
+    <button class="nav-toggle" type="button" aria-label="Open Menu" aria-expanded="false" aria-controls="site-nav">
+      <span></span>
+    </button>
+    <nav class="site-nav" id="site-nav" aria-label="Primary">
+      <a href="index.html">Home</a>
+      <a class="nav-shop" href="shop.html">Shop</a>
+      <a href="sustainability.html">Sustainability</a>
+      <a href="about.html">About</a>
+      <a href="contact.html" aria-current="page">Contact</a>
+      <a href="cart.html">Cart<span class="cart-count" data-cart-count></span></a>
+    </nav>
+  </header>
+
+  <main id="main" class="contact-layout">
+    <div class="contact-copy">
+      <h1>Let’s Work Together!</h1>
+      <a class="email" href="mailto:pukipockets@gmail.com">pukipockets@gmail.com</a>
+      <p class="kicker">Stores to find us</p>
+      <ul class="stockists">
+        <li>
+          <a href="https://www.instagram.com/challwa.house/" target="_blank" rel="noopener">Challwa.House</a>
+          <span>Ayampe, Ecuador</span>
+        </li>
+        <li>
+          <a href="https://www.instagram.com/balsasurfcamp/" target="_blank" rel="noopener">Balsa Surf Camp</a>
+          <span>La Punta, Montañita, Ecuador</span>
+        </li>
+      </ul>
+      <div class="contact-links">
+        <a href="https://www.instagram.com/pukipockets/" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://www.facebook.com/pukipockets/" target="_blank" rel="noopener">Facebook</a>
+      </div>
+    </div>
+    <div>
+      <p class="form-note">Your email app should open with this message. If it doesn’t, write to <a href="mailto:pukipockets@gmail.com">pukipockets@gmail.com</a>.</p>
+      <form class="contact-form">
+        <div class="name-row">
+          <div>
+            <label for="first">First Name <span class="req">(required)</span></label>
+            <input id="first" name="first" required autocomplete="given-name">
+          </div>
+          <div>
+            <label for="last">Last Name <span class="req">(required)</span></label>
+            <input id="last" name="last" required autocomplete="family-name">
+          </div>
+        </div>
+        <div class="field">
+          <label for="email">Email <span class="req">(required)</span></label>
+          <input id="email" name="email" type="email" required autocomplete="email">
+        </div>
+        <div class="field">
+          <label for="subject">Subject <span class="req">(required)</span></label>
+          <input id="subject" name="subject" required>
+        </div>
+        <div class="field">
+          <label for="message">Message <span class="req">(required)</span></label>
+          <textarea id="message" name="message" required></textarea>
+        </div>
+        <button class="text-link" type="submit">Submit</button>
+      </form>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-brand">
+      <p class="footer-name">PukiPockets</p>
+      <p>Hand-made in Ecuador.</p>
+      <p><a href="mailto:pukipockets@gmail.com">pukipockets@gmail.com</a></p>
+    </div>
+    <div>
+      <p class="footer-label">Stockists</p>
+      <ul>
+        <li><a href="https://www.instagram.com/challwa.house/" target="_blank" rel="noopener">Challwa.House</a><span>Ayampe, Ecuador</span></li>
+        <li><a href="https://www.instagram.com/balsasurfcamp/" target="_blank" rel="noopener">Balsa Surf Camp</a><span>La Punta, Montañita, Ecuador</span></li>
+      </ul>
+    </div>
+    <div>
+      <p class="footer-label">Visit</p>
+      <ul>
+        <li><a href="https://www.instagram.com/pukipockets/" target="_blank" rel="noopener">Instagram</a></li>
+        <li><a href="https://www.facebook.com/pukipockets/" target="_blank" rel="noopener">Facebook</a></li>
+      </ul>
+    </div>
+  </footer>
+  <script src="js/main.js?v=5"></script>
+</body>
+</html>
