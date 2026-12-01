@@ -1,5 +1,5 @@
 const PROJECT_ID = "b56e18d47c72ab683b10814fe9495694";
-const EVM_ADDRESS = "0xB37617c578e11E5B446b456a61C2C5AB89ac47d4";
+const EVM_ADDRESS = "0x98B4C9aeB84f23421A5d187Ac5CdEf564702e538";
 const SOLANA_ADDRESS = "4VVYN31vweBTc3APP9YGJoNPYbEnL4ihAZXYwvaphuQY";
 
 const cryptoButton = document.querySelector("[data-pay='crypto']");
